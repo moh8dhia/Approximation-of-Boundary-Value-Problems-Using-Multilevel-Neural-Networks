@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Résultats et poids des modèles
+results/*
+!results/.gitkeep
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+runs/          # TensorBoard
+wandb/
+
+# Données générées (maillages, solutions de référence volumineuses)
+data/
+
+# LaTeX (rapport et slides)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+*.nav
+*.snm
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
